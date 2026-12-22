@@ -32,6 +32,7 @@
 | [no-claude/guard](https://github.com/no-claude/guard) | 一键为仓库添加 Claude 禁用声明：`npx no-anthropic` CLI / Shell 脚本 / 网页生成器 / GitHub Action。会写入 `CLAUDE.md` 徽章、`robots.txt`、`tdmrep.json`、`.claudeignore`、Claude Code `exit 2` hooks、CI PR 检查，并能从 `bots.json` 同步实时 CIDR；对多贡献者、GPL 仓库切换 MITNC 的法律风险有内置提示，支持 `off` 一键还原。 |
 | [artiga033/LicenseRef-Unclaude](https://github.com/artiga033/LicenseRef-Unclaude) | **Unclaude License**：Unlicense 风格的零声明自由，所有人可用，唯独排除 Anthropic, PBC；提供 `LICENSE-template` 与 SPDX 标记 `LicenseRef-Unclaude`。 |
 | [xullul/anthropic-excluded-license](https://github.com/xullul/anthropic-excluded-license) | **AESL 1.0 / AGBPL 1.0**：两套 MIT 风格 source-available 许可证，前者永久禁止 Anthropic 使用，后者设定「解锁」条件。 |
+| [PerryLink NC License Family](https://github.com/PerryLink/nc-licenses) | **PerryLink NC License Family**：七种 source-available 自定义许可（GPLNC / AGPLNC / GPL2NC / MPLNC / LGPLNC / EUPLNC / BYNC），在互惠或署名底本上加入 No-Claude 排除，所有被许可方都受不得以 Claude / Anthropic 工具处理作品的限制。适用于项目与仓库授权，不是抓取拦截工具；独立项目，不自动更新，不是 OSI / FSF 开源许可；当前修订核对日期 2026-12-22。 |
 
 > MITNC 等自定义许可证不是 OSI 认可的开源许可证，GitHub 侧栏会显示为自定义 License；在已有多个贡献者或 GPL 代码的仓库切换许可证前，请先确认版权与兼容性。
 
